@@ -7,10 +7,8 @@ import (
 	"unicode"
 )
 
-// ============================================================
 // 1. HEX AND BINARY CONVERSION
-// ============================================================
-//
+
 // Finds "1E (hex)" or "10 (bin)" and replaces with decimal.
 //
 // Edge cases handled:
@@ -40,10 +38,8 @@ func applyHexBin(text string) string {
 	})
 }
 
-// ============================================================
 // 2. CASE TRANSFORMATIONS — (up), (low), (cap)
-// ============================================================
-//
+
 // Modifies word(s) before the flag.
 // Optional count: (up, 3) affects the 3 words before it.
 //
@@ -136,10 +132,8 @@ func capitalize(s string) string {
 	return string(runes)
 }
 
-// ============================================================
 // 3. PUNCTUATION SPACING
-// ============================================================
-//
+
 // Removes spaces before punctuation, ensures space after.
 //
 // Edge cases handled:
@@ -164,10 +158,8 @@ func fixPunctuation(text string) string {
 	return text
 }
 
-// ============================================================
 // 4. QUOTE FORMATTING
-// ============================================================
-//
+
 // Removes extra spaces inside single-quote pairs: ' word ' → 'word'
 //
 // Edge cases handled:
@@ -188,10 +180,8 @@ func fixQuotes(text string) string {
 	})
 }
 
-// ============================================================
 // 5. ARTICLE CORRECTION — "a" → "an"
-// ============================================================
-//
+
 // Converts "a" to "an" before words starting with a vowel or 'h'.
 //
 // Edge cases handled:
